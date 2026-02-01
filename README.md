@@ -49,3 +49,22 @@ In this project, I focused on making the system "production-ready" by implementi
    ```bash
    dotnet run --project ./NotificationService/NotificationService.Consumer
    ```
+
+## 🧪 Testing the System
+
+You can test the reservation flow by sending a `POST` request to the API.
+
+**Endpoint:** `POST https://localhost:7184/api/reservation` (Update the port if necessary)
+
+**Example Payload:**
+
+```json
+{
+  "guestId": "8a0fbb67-e884-4cb9-9869-eeee9703b92f",
+  "resarvationStartDate": "2026-06-03T14:00:00Z",
+  "resarvationEndDate": "2026-06-13T11:00:00Z",
+  "policy": 1,
+  "OneDayPrice": 900,
+  "roomType": "Suite"
+}
+```
