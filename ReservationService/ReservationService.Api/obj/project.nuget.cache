@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "o/Uouepe5eY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Api\\ReservationService.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\METE\\.nuget\\packages\\confluent.kafka\\2.13.0\\confluent.kafka.2.13.0.nupkg.sha512",
+    "C:\\Users\\METE\\.nuget\\packages\\librdkafka.redist\\2.13.0\\librdkafka.redist.2.13.0.nupkg.sha512",
+    "C:\\Users\\METE\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.2\\microsoft.aspnetcore.openapi.10.0.2.nupkg.sha512",
+    "C:\\Users\\METE\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,17 @@
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Application\obj\Debug\net10.0\ReservationService.Application.csproj.AssemblyReference.cache
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Application\obj\Debug\net10.0\ReservationService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Application\obj\Debug\net10.0\ReservationService.Application.AssemblyInfoInputs.cache
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Application\obj\Debug\net10.0\ReservationService.Application.AssemblyInfo.cs
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Application\obj\Debug\net10.0\ReservationService.Application.csproj.CoreCompileInputs.cache
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Application\bin\Debug\net10.0\ReservationService.Application.deps.json
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Application\bin\Debug\net10.0\ReservationService.Application.dll
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Application\bin\Debug\net10.0\ReservationService.Application.pdb
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Application\bin\Debug\net10.0\ReservationService.Domain.dll
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Application\bin\Debug\net10.0\ReservationService.Infrastructure.dll
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Application\bin\Debug\net10.0\ReservationService.Domain.pdb
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Application\bin\Debug\net10.0\ReservationService.Infrastructure.pdb
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Application\obj\Debug\net10.0\Reservat.A3741255.Up2Date
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Application\obj\Debug\net10.0\ReservationService.Application.dll
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Application\obj\Debug\net10.0\refint\ReservationService.Application.dll
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Application\obj\Debug\net10.0\ReservationService.Application.pdb
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Application\obj\Debug\net10.0\ref\ReservationService.Application.dll

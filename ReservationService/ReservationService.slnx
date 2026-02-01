@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Project Path="ResarvationService.Contracts/ResarvationService.Contracts.csproj" />
+  <Project Path="ReservationService.Api/ReservationService.Api.csproj" />
+  <Project Path="ReservationService.Application/ReservationService.Application.csproj" />
+  <Project Path="ReservationService.Domain/ReservationService.Domain.csproj" />
+  <Project Path="ReservationService.Infrastructure/ReservationService.Infrastructure.csproj" />
+</Solution>

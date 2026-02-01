@@ -1,0 +1,15 @@
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ResarvationService.Contracts\bin\Debug\net10.0\ResarvationService.Contracts.deps.json
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ResarvationService.Contracts\bin\Debug\net10.0\ResarvationService.Contracts.dll
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ResarvationService.Contracts\bin\Debug\net10.0\ResarvationService.Contracts.pdb
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ResarvationService.Contracts\bin\Debug\net10.0\ReservationService.Domain.dll
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ResarvationService.Contracts\bin\Debug\net10.0\ReservationService.Domain.pdb
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ResarvationService.Contracts\obj\Debug\net10.0\ResarvationService.Contracts.csproj.AssemblyReference.cache
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ResarvationService.Contracts\obj\Debug\net10.0\ResarvationService.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ResarvationService.Contracts\obj\Debug\net10.0\ResarvationService.Contracts.AssemblyInfoInputs.cache
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ResarvationService.Contracts\obj\Debug\net10.0\ResarvationService.Contracts.AssemblyInfo.cs
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ResarvationService.Contracts\obj\Debug\net10.0\ResarvationService.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ResarvationService.Contracts\obj\Debug\net10.0\Resarvat.F72CE0B4.Up2Date
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ResarvationService.Contracts\obj\Debug\net10.0\ResarvationService.Contracts.dll
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ResarvationService.Contracts\obj\Debug\net10.0\refint\ResarvationService.Contracts.dll
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ResarvationService.Contracts\obj\Debug\net10.0\ResarvationService.Contracts.pdb
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ResarvationService.Contracts\obj\Debug\net10.0\ref\ResarvationService.Contracts.dll

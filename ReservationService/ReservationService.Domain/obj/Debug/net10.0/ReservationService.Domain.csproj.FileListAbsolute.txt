@@ -1,0 +1,11 @@
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Domain\bin\Debug\net10.0\ReservationService.Domain.deps.json
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Domain\bin\Debug\net10.0\ReservationService.Domain.dll
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Domain\bin\Debug\net10.0\ReservationService.Domain.pdb
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Domain\obj\Debug\net10.0\ReservationService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Domain\obj\Debug\net10.0\ReservationService.Domain.AssemblyInfoInputs.cache
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Domain\obj\Debug\net10.0\ReservationService.Domain.AssemblyInfo.cs
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Domain\obj\Debug\net10.0\ReservationService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Domain\obj\Debug\net10.0\ReservationService.Domain.dll
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Domain\obj\Debug\net10.0\refint\ReservationService.Domain.dll
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Domain\obj\Debug\net10.0\ReservationService.Domain.pdb
+C:\Users\METE\source\repos\IntrerviewPrep2026\ReservationService\ReservationService.Domain\obj\Debug\net10.0\ref\ReservationService.Domain.dll

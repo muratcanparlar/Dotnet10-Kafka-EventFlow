@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "6dC1HNEBN9U=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\ReservationService.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\METE\\.nuget\\packages\\confluent.kafka\\2.13.0\\confluent.kafka.2.13.0.nupkg.sha512",
+    "C:\\Users\\METE\\.nuget\\packages\\librdkafka.redist\\2.13.0\\librdkafka.redist.2.13.0.nupkg.sha512"
+  ],
+  "logs": []
+}

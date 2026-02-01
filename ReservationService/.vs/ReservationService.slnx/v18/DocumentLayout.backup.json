@@ -1,0 +1,354 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0089FA82-61BD-F29B-5702-945E57028A48}|ReservationService.Infrastructure\\ReservationService.Infrastructure.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.infrastructure\\kafkaproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0089FA82-61BD-F29B-5702-945E57028A48}|ReservationService.Infrastructure\\ReservationService.Infrastructure.csproj|solutionrelative:reservationservice.infrastructure\\kafkaproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CDBBD63-E690-B7E5-F6FF-543565562728}|ReservationService.Api\\ReservationService.Api.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CDBBD63-E690-B7E5-F6FF-543565562728}|ReservationService.Api\\ReservationService.Api.csproj|solutionrelative:reservationservice.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CDBBD63-E690-B7E5-F6FF-543565562728}|ReservationService.Api\\ReservationService.Api.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CDBBD63-E690-B7E5-F6FF-543565562728}|ReservationService.Api\\ReservationService.Api.csproj|solutionrelative:reservationservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CDBBD63-E690-B7E5-F6FF-543565562728}|ReservationService.Api\\ReservationService.Api.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3CDBBD63-E690-B7E5-F6FF-543565562728}|ReservationService.Api\\ReservationService.Api.csproj|solutionrelative:reservationservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CDBBD63-E690-B7E5-F6FF-543565562728}|ReservationService.Api\\ReservationService.Api.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3CDBBD63-E690-B7E5-F6FF-543565562728}|ReservationService.Api\\ReservationService.Api.csproj|solutionrelative:reservationservice.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.application\\commands\\reservation\\createreservationcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|solutionrelative:reservationservice.application\\commands\\reservation\\createreservationcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.application\\roomfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|solutionrelative:reservationservice.application\\roomfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.application\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|solutionrelative:reservationservice.application\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.application\\pricecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|solutionrelative:reservationservice.application\\pricecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.application\\nonrefundablepricestrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|solutionrelative:reservationservice.application\\nonrefundablepricestrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.application\\refundablepricestrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|solutionrelative:reservationservice.application\\refundablepricestrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.application\\ipricestrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|solutionrelative:reservationservice.application\\ipricestrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.application\\suiteroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|solutionrelative:reservationservice.application\\suiteroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.application\\standardroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|solutionrelative:reservationservice.application\\standardroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0089FA82-61BD-F29B-5702-945E57028A48}|ReservationService.Infrastructure\\ReservationService.Infrastructure.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.infrastructure\\ikafkaproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0089FA82-61BD-F29B-5702-945E57028A48}|ReservationService.Infrastructure\\ReservationService.Infrastructure.csproj|solutionrelative:reservationservice.infrastructure\\ikafkaproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CDBBD63-E690-B7E5-F6FF-543565562728}|ReservationService.Api\\ReservationService.Api.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.api\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CDBBD63-E690-B7E5-F6FF-543565562728}|ReservationService.Api\\ReservationService.Api.csproj|solutionrelative:reservationservice.api\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CDBBD63-E690-B7E5-F6FF-543565562728}|ReservationService.Api\\ReservationService.Api.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CDBBD63-E690-B7E5-F6FF-543565562728}|ReservationService.Api\\ReservationService.Api.csproj|solutionrelative:reservationservice.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|solutionrelative:docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.application\\commands\\reservation\\icreatereservationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B72192B-F480-422E-7A8A-56C539778BDA}|ReservationService.Application\\ReservationService.Application.csproj|solutionrelative:reservationservice.application\\commands\\reservation\\icreatereservationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C259FBCE-AC42-1A18-06F8-441F55253A2D}|ReservationService.Domain\\ReservationService.Domain.csproj|c:\\users\\mete\\source\\repos\\intrerviewprep2026\\reservationservice\\reservationservice.domain\\enum\\policy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C259FBCE-AC42-1A18-06F8-441F55253A2D}|ReservationService.Domain\\ReservationService.Domain.csproj|solutionrelative:reservationservice.domain\\enum\\policy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Api\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "ReservationService.Api\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Api\\WeatherForecast.cs",
+              "RelativeToolTip": "ReservationService.Api\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T14:06:44.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ReservationService.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Api\\appsettings.Development.json",
+              "RelativeToolTip": "ReservationService.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-01T14:06:26.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateReservationCommand.cs",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\Commands\\Reservation\\CreateReservationCommand.cs",
+              "RelativeDocumentMoniker": "ReservationService.Application\\Commands\\Reservation\\CreateReservationCommand.cs",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\Commands\\Reservation\\CreateReservationCommand.cs",
+              "RelativeToolTip": "ReservationService.Application\\Commands\\Reservation\\CreateReservationCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T18:28:38.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "ReservationService.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Api\\appsettings.json",
+              "RelativeToolTip": "ReservationService.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-27T17:39:26.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NonRefundablePriceStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\NonRefundablePriceStrategy.cs",
+              "RelativeDocumentMoniker": "ReservationService.Application\\NonRefundablePriceStrategy.cs",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\NonRefundablePriceStrategy.cs",
+              "RelativeToolTip": "ReservationService.Application\\NonRefundablePriceStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T18:25:21.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IPriceStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\IPriceStrategy.cs",
+              "RelativeDocumentMoniker": "ReservationService.Application\\IPriceStrategy.cs",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\IPriceStrategy.cs",
+              "RelativeToolTip": "ReservationService.Application\\IPriceStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T18:18:16.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SuiteRoom.cs",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\SuiteRoom.cs",
+              "RelativeDocumentMoniker": "ReservationService.Application\\SuiteRoom.cs",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\SuiteRoom.cs",
+              "RelativeToolTip": "ReservationService.Application\\SuiteRoom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:33:39.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PriceContext.cs",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\PriceContext.cs",
+              "RelativeDocumentMoniker": "ReservationService.Application\\PriceContext.cs",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\PriceContext.cs",
+              "RelativeToolTip": "ReservationService.Application\\PriceContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T18:41:57.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "KafkaProducer.cs",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Infrastructure\\KafkaProducer.cs",
+              "RelativeDocumentMoniker": "ReservationService.Infrastructure\\KafkaProducer.cs",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Infrastructure\\KafkaProducer.cs",
+              "RelativeToolTip": "ReservationService.Infrastructure\\KafkaProducer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:53:06.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RefundablePriceStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\RefundablePriceStrategy.cs",
+              "RelativeDocumentMoniker": "ReservationService.Application\\RefundablePriceStrategy.cs",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\RefundablePriceStrategy.cs",
+              "RelativeToolTip": "ReservationService.Application\\RefundablePriceStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T18:24:36.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Api\\Program.cs",
+              "RelativeDocumentMoniker": "ReservationService.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Api\\Program.cs",
+              "RelativeToolTip": "ReservationService.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T18:45:56.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\Room.cs",
+              "RelativeDocumentMoniker": "ReservationService.Application\\Room.cs",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\Room.cs",
+              "RelativeToolTip": "ReservationService.Application\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:31:14.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RoomFactory.cs",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\RoomFactory.cs",
+              "RelativeDocumentMoniker": "ReservationService.Application\\RoomFactory.cs",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\RoomFactory.cs",
+              "RelativeToolTip": "ReservationService.Application\\RoomFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:34:12.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IKafkaProducer.cs",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Infrastructure\\IKafkaProducer.cs",
+              "RelativeDocumentMoniker": "ReservationService.Infrastructure\\IKafkaProducer.cs",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Infrastructure\\IKafkaProducer.cs",
+              "RelativeToolTip": "ReservationService.Infrastructure\\IKafkaProducer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:52:30.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-01-15T19:49:20.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "ReservationService.Api\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "ReservationService.Api\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T20:04:07.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StandardRoom.cs",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\StandardRoom.cs",
+              "RelativeDocumentMoniker": "ReservationService.Application\\StandardRoom.cs",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\StandardRoom.cs",
+              "RelativeToolTip": "ReservationService.Application\\StandardRoom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T19:32:59.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ICreateReservationHandler.cs",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\Commands\\Reservation\\ICreateReservationHandler.cs",
+              "RelativeDocumentMoniker": "ReservationService.Application\\Commands\\Reservation\\ICreateReservationHandler.cs",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Application\\Commands\\Reservation\\ICreateReservationHandler.cs",
+              "RelativeToolTip": "ReservationService.Application\\Commands\\Reservation\\ICreateReservationHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T20:03:03.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ReservationController.cs",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Api\\Controllers\\ReservationController.cs",
+              "RelativeDocumentMoniker": "ReservationService.Api\\Controllers\\ReservationController.cs",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Api\\Controllers\\ReservationController.cs",
+              "RelativeToolTip": "ReservationService.Api\\Controllers\\ReservationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T20:04:29.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Policy.cs",
+              "DocumentMoniker": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Domain\\Enum\\Policy.cs",
+              "RelativeDocumentMoniker": "ReservationService.Domain\\Enum\\Policy.cs",
+              "ToolTip": "C:\\Users\\METE\\source\\repos\\IntrerviewPrep2026\\ReservationService\\ReservationService.Domain\\Enum\\Policy.cs",
+              "RelativeToolTip": "ReservationService.Domain\\Enum\\Policy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T20:13:46.399Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
